@@ -10,7 +10,9 @@
 
 Builds here are for trying new features early. They can have faults and can change from one build to the next. For everyday work, use the [official releases](https://github.com/sjdailabs/codravel-releases).
 
-Codravel is free to use. Its source code is kept in a private repository.
+Anyone may use Codravel, free and without limit, under the terms in [LICENSE](LICENSE), the Codravel Free Use Licence 1.0. Its source code is kept in a private repository.
+
+It comes as it is, without any warranty, and these early builds more so: use them at your own risk and keep backups. You are responsible for what your agents do and for the costs of the services you connect. As far as the law allows, SJD and the author are not liable for damage from its use. The licences of the parts made by others are installed with it in `THIRD-PARTY-NOTICES.txt`.
 
 ## Check what you downloaded
 
